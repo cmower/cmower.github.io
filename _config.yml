@@ -1,0 +1,17 @@
+title: Christopher E. Mower
+description: Robotics and machine learning research, publications, and open-source software by Christopher E. Mower.
+url: https://cmower.github.io
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+collections:
+  papers:
+    output: false
+  earlier_work:
+    output: false
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

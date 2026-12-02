@@ -1,0 +1,255 @@
+- month: "2026-06"
+  text: >-
+    We released [HapTile](https://arxiv.org/abs/2606.04825), a [vision–tactile
+    dataset](https://huggingface.co/datasets/HapTile2026/HapTile) for learning manipulation tasks that
+    depend on contact.
+
+- month: "2026-05"
+  text: >-
+    Our [trust region inverse reinforcement learning preprint](https://arxiv.org/abs/2605.11020) is out,
+    along with [code and robot demonstrations](https://anishhdiwan.github.io/trust-region-irl/).
+
+- month: "2026-03"
+  text: >-
+    Our [ROS-LLM paper](https://www.nature.com/articles/s42256-026-01186-z) appeared in *Nature Machine
+    Intelligence*. It describes how robots can use large language models to act on instructions.
+
+- month: "2024-08"
+  text: >-
+    I was promoted to senior research scientist.
+
+- month: "2024-07"
+  text: >-
+    visited ETH Zurich, Switzerland to commence projects with [Prof Marco Hutter][Marco Hutter].
+
+- month: "2024-07"
+  text: >-
+    visited TU Darmstadt, Germany to commence project with [Prof Jan Peters][Jan Peters].
+
+- month: "2024-06"
+  text: >-
+    released paper about our recent work on the ROS-LLM framework, find the [paper on
+    arXiv](https://arxiv.org/abs/2406.19741) and the [code
+    here](https://github.com/huawei-noah/HEBO/tree/rosllm).
+
+- month: "2024-06"
+  text: >-
+    visited Shenzhen and Dongguan, China to [support HDC 2024 with Huawei Cloud team and LEJU
+    Robotics](https://www.linkedin.com/posts/christopher-mower-2044275a_today-huaweis-hdc-2024-commenced-i-cant-activity-7209923077760008192-t1BY).
+
+- month: "2024-03"
+  text: >-
+    visited Hangzhou, China to implement experiments for an upcoming paper and code release.
+
+- month: "2024-02"
+  text: >-
+    [recent work
+    released](https://www.linkedin.com/posts/christopher-mower-2044275a_optcontrolsynthfromlangpdf-activity-7161743914595528704-6LZq?utm_source=share&utm_medium=member_desktop)
+    on using LLMs to generate optimal controllers, see website [here](https://llm4mpc.github.io/)!
+
+- month: "2024-01"
+  text: >-
+    paper accepted at the [IEEE International Conference on Robotics and
+    Automation](https://2024.ieee-icra.org/) (ICRA) 2024!
+
+- month: "2023-08"
+  text: >-
+    [started new
+    role](https://www.linkedin.com/posts/christopher-mower-2044275a_excited-to-have-joined-huawei-technologies-activity-7097900706233217024-ii2k)
+    at Huawei Technologies Research and Development.
+
+- month: "2023-08"
+  text: >-
+    [finished my
+    post-doc](https://www.linkedin.com/posts/christopher-mower-2044275a_faros-activity-7094982952048066560-_AXC)
+    at King's College London.
+
+- month: "2023-07"
+  text: >-
+    article accepted at the [Conference on New Technologies for Computer and Robot Assisted
+    Surgery](https://cras-eu.org/) (CRAS) 2023!
+
+- month: "2023-07"
+  text: >-
+    article accepted at the [International Conference on Medical Image Computing and Computer Assisted
+    Intervention](http://www.miccai.org/) (MICCAI) 2023!
+
+- month: "2023-07"
+  text: >-
+    visited Sorbonne University, Paris for the [FAROS](https://h2020faros.eu/) Integration week.
+
+- month: "2023-06"
+  text: >-
+    [Released
+    code](https://www.linkedin.com/posts/christopher-mower-2044275a_github-cmowerfri-client-sdkpython-kuka-activity-7079782630287630336-MzWf)
+    for [FRI-Client-SDK_Python](https://github.com/cmower/FRI-Client-SDK_Python), that provides Python
+    bindings for the FRI Client SDK C++ from KUKA.
+
+- month: "2023-05"
+  text: >-
+    attended ICRA 2023 and [presented our latest
+    work](https://www.linkedin.com/posts/christopher-mower-2044275a_icra2023-activity-7071915958272962560-GDpe?utm_source=share&utm_medium=member_desktop).
+
+- month: "2023-04"
+  text: >-
+    [Moved to Zurich,
+    Switzerland](https://www.linkedin.com/posts/christopher-mower-2044275a_had-a-great-experience-as-a-visiting-scholar-activity-7075554959496224768-Mlp-)
+    to start a Visiting Scholar position at Balgrist University Hospital. I have joined the [Research in
+    Orthopedic Computer Science (ROCS) Group](https://rocs.balgrist.ch/) hosted by [Prof. Dr. Philipp
+    Fürnstahl][Philipp Fürnstahl].
+
+- month: "2023-04"
+  text: >-
+    [released
+    code](https://www.linkedin.com/posts/christopher-mower-2044275a_github-cmowerarucomarkers-a-compact-activity-7047248728721641473-wnKg?utm_source=share&utm_medium=member_desktop)
+    for [aruco_markers](https://github.com/cmower/aruco_markers).
+
+- month: "2023-03"
+  text: >-
+    [Moved to Leuven, Belgium to start a Visiting Scholar position at KU
+    Leuven](https://www.linkedin.com/posts/christopher-mower-2044275a_excited-to-have-joined-the-robot-assisted-activity-7047273445482459136-cXRD).
+    I have joined the [Robot-Assisted Surgery Group](https://www.mech.kuleuven.be/en/pma/research/ras)
+    hosted by [Prof. Emmanuel Vander Poorten][Emmanuel Vander Poorten].
+
+- month: "2023-03"
+  text: >-
+    released code for [Spatial CasADi](https://github.com/cmower/spatial-casadi).
+
+- month: "2023-02"
+  text: >-
+    gave a talk at the King's SIE seminar on optimization-based methods for shared autonomy,
+    [slides](https://docs.google.com/presentation/d/1k46sNR4iezMtV_8GTC8cv9S0GsNJljOtpxLJ70d1lBw/edit?usp=sharing).
+
+- month: "2023-01"
+  text: >-
+    [two papers
+    accepted](https://www.linkedin.com/posts/christopher-mower-2044275a_happy-to-share-our-paper-optas-an-optimization-based-activity-7020994629265182720-y7PO)
+    at the IEEE International Conference on Robotics and Automation (ICRA) 2023 in London, UK!
+
+- month: "2022-12"
+  text: >-
+    Attended and [presented
+    at](https://www.linkedin.com/posts/christopher-mower-2044275a_corl2022-activity-7010533542069731328-X-IP?utm_source=share&utm_medium=member_desktop)
+    CoRL 2022 in Auckland, New Zealand.
+
+- month: "2022-12"
+  text: >-
+    [awarded
+    funding](https://www.linkedin.com/posts/christopher-mower-2044275a_thrilled-to-announce-i-have-been-awarded-activity-7004425738011512833-HX1i?utm_source=share&utm_medium=member_desktop)
+    from the King's Global Engagement Partnership fund. This will support two visiting positions at KU
+    Lueven, Belgium and Balgrist University Hospital, Switzerland.
+
+- month: "2022-11"
+  text: >-
+    released the code for the [ROS-PyBullet
+    Interface](https://github.com/ros-pybullet/ros_pybullet_interface).
+
+- month: "2022-10"
+  text: >-
+    [demonstrated some of my
+    work](https://www.linkedin.com/posts/school-of-biomedical-engineering-imaging-sciences_newscientistlive-thankyou-activity-6984504254359076864-Jt1S?utm_source=share&utm_medium=member_desktop)
+    in learning from demonstration, robotics, and shared autonomy to the public at [New Scientist Live,
+    ExCeL London 2022](https://live.newscientist.com/). You can see a video of my demonstration
+    [here](https://youtu.be/1sswYtsS7Uc).
+
+- month: "2022-09"
+  text: >-
+    paper accepted at the Conference for Robot Learning (CoRL) 2022! Submission can be found
+    [here](https://openreview.net/forum?id=Ag-vOezQ0Gw).
+
+- month: "2022-09"
+  text: >-
+    [visited KU Leuven](https://h2020faros.eu/post/2022-09-12-reviewmeeting/) for the fourth [integration
+    week and mid-review](https://h2020faros.eu/post/2022-10-01-reviewsuccess/) for the [EU Horizon 2020
+    FAROS project](https://h2020faros.eu/).
+
+- month: "2022-07"
+  text: >-
+    [graduated](https://www.linkedin.com/posts/christopher-mower-2044275a_i-have-been-very-lucky-to-have-such-great-activity-6952714830554259457-sqSd?utm_source=linkedin_share&utm_medium=member_desktop_web)
+    from the University of Edinburgh with a PhD in Informatics .
+
+- month: "2022-07"
+  text: >-
+    attended Surgical and Interventional Engineering Summer School at Guy's and St. Thomas' Hospital,
+    King's College London.
+
+- month: "2022-06"
+  text: >-
+    attended King's NeuroLab Teaching Sessions: Posterior lumbar spine approaches.
+
+- month: "2022-05"
+  text: >-
+    paper accepted to [IEEE 2022 ICRA Workshop on Shared Autonomy in Physical Human-Robot Interaction:
+    Adaptability and Trust](https://sites.google.com/view/saphri-icra2022/home).
+
+- month: "2022-05"
+  text: >-
+    [started new
+    role](https://www.linkedin.com/posts/christopher-mower-2044275a_today-was-my-last-day-in-the-statistical-activity-6928403910600613888-AI_a?utm_source=share&utm_medium=member_desktop)
+    as Research Associate for Surgical Robot Control at King's College London.
+
+- month: "2022-05"
+  text: >-
+    finished post-doc at the University of Edinburgh.
+
+- month: "2022-02"
+  text: >-
+    won first prize for the best poster on "Non-prehensile Dual Arm Manipulation" at the [5th IEEE UK &
+    Ireland RAS Conference 2022](https://sites.google.com/view/ieee-turing-ras-seminar/home?authuser=0)
+    with my colleages [João Moura], [Christian Rauch], [Vladimir Ivan], and supervisor [Sethu
+    Vijayakumar].
+
+- month: "2021-09"
+  text: >-
+    started a Research Associate position at the University of Edinburgh. I will be collaborating on the
+    [European Union Horizon 2020 HARMONY project](https://harmony-eu.org/).
+
+- month: "2021-09"
+  text: >-
+    [passed the viva for my
+    PhD](https://www.linkedin.com/posts/christopher-mower-2044275a_today-i-successfully-defended-my-phd-thesis-activity-6849067211982684160-W3GX)!
+    My examiners were [Professor Nick Hawes][Nick Hawes] (University of Oxford) , and [Dr Michael
+    Herrmann][J. Michael Herrmann] (University of Edinburgh).
+
+- month: "2021-07"
+  text: >-
+    [published paper](http://www.roboticsproceedings.org/rss17/p028.html) at Robotics: Science and Systems
+    (RSS) 2021 (virtual conference).
+
+- month: "2019-10"
+  text: >-
+    [published paper](https://ieeexplore.ieee.org/document/8956304) at IEEE International Conference on
+    Robot and Human Interactive Communication (RO-MAN) 2019 in New Delhi, India.
+
+- month: "2019-08"
+  text: >-
+    [published paper](https://ieeexplore.ieee.org/document/8843265) at IEEE International Conference on
+    Automation Science and Engineering (CASE) 2019 in Vancouver, Canada.
+
+- month: "2017-08"
+  text: >-
+    [published paper](https://ieeexplore.ieee.org/document/8256092) at IEEE International Conference on
+    Automation Science and Engineering (CASE) 2017.
+
+- month: "2017-06"
+  text: >-
+    [awarded the First Prize for Greatest Potential for Positive Impact at the Robots for Resilient
+    Infrastructure Challenge](https://twitter.com/wxmerkt/status/880261443517644800?s=20), Leeds, UK.
+    Project team: [Wolfgang Merkt], [Theodoros Stouraitis], and myself.
+
+- month: "2016-09"
+  text: >-
+    started PhD Informatics at the University of Edinburgh.
+
+- month: "2016-09"
+  text: >-
+    graduated from Imperial College London, MSc Computing (Visual Information Processing).
+
+- month: "2015-09"
+  text: >-
+    graduated from the University of Manchester, MSc Applied Mathematics with Numerical Analysis.
+
+- month: "2012-09"
+  text: >-
+    graduated from the University of Sheffield, BSc Mathematics.
+

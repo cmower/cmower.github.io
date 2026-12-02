@@ -1,0 +1,313 @@
+- name: Code contributor
+  projects:
+  - name: rosdistro
+    repository: ros/rosdistro
+    documentation: https://github.com/ros/rosdistro/blob/master/CONTRIBUTING.md
+    stars: 1104
+    forks: 2873
+    description: Registry of ROS package releases and rosdep rules for resolving system dependencies.
+  - name: kinpy
+    repository: neka-nat/kinpy
+    stars: 181
+    forks: 28
+    description: Python toolkit for computing forward kinematics, inverse kinematics, and Jacobians from robot models.
+  - name: HEBO
+    repository: huawei-noah/HEBO
+    documentation: https://hebo.readthedocs.io/en/latest/
+    stars: 2825
+    forks: 474
+    description: Research implementations of Bayesian optimisation, reinforcement learning, and generative models from Huawei’s Noah’s Ark Lab.
+  - name: PythonRobotics
+    repository: AtsushiSakai/PythonRobotics
+    documentation: https://atsushisakai.github.io/PythonRobotics/
+    stars: 31017
+    forks: 7458
+    description: Robotics textbook with Python examples of localisation, mapping, path planning, and control.
+  - name: gitignore
+    repository: github/gitignore
+    documentation: https://docs.github.com/en/get-started/git-basics/ignoring-files
+    stars: 176501
+    forks: 81973
+    description: GitHub’s collection of `.gitignore` templates for programming languages, editors, and build tools.
+  - name: bullet3
+    repository: bulletphysics/bullet3
+    documentation: https://github.com/bulletphysics/bullet3/blob/master/docs/Bullet_User_Manual.pdf
+    stars: 14932
+    forks: 3124
+    description: Bullet Physics SDK for real-time collision detection and physics simulation, with Python bindings through PyBullet.
+  - name: movement_primitives
+    repository: dfki-ric/movement_primitives
+    documentation: https://dfki-ric.github.io/movement_primitives/
+    stars: 310
+    forks: 59
+    description: Python library for learning robot movements from demonstrations using dynamical and probabilistic movement primitives.
+  - name: ros_kortex
+    repository: Kinovarobotics/ros_kortex
+    documentation: https://github.com/Kinovarobotics/ros_kortex/blob/noetic-devel/kortex_driver/readme.md
+    stars: 223
+    forks: 184
+    description: ROS drivers, simulation packages, and examples for Kinova KORTEX robotic arms.
+  - name: EXOTica
+    repository: ipab-slmc/exotica
+    documentation: https://ipab-slmc.github.io/exotica/
+    stars: 165
+    forks: 69
+    description: C++ optimisation framework with Python bindings for robot motion planning.
+  - name: polhemus_ros_driver
+    repository: ipab-slmc/polhemus_ros_driver
+    stars: 5
+    forks: 2
+    description: ROS driver that publishes coordinate transforms from Polhemus Liberty magnetic tracking sensors.
+  - name: lbr_fri_ros2_stack
+    repository: lbr-stack/lbr_fri_ros2_stack
+    documentation: https://lbr-stack.readthedocs.io/en/latest/lbr_fri_ros2_stack/lbr_fri_ros2_stack/doc/lbr_fri_ros2_stack.html
+    stars: 278
+    forks: 111
+    description: ROS 2 drivers, controllers, and Gazebo support for KUKA LBR iiwa and Med robots.
+  - name: urdf2casadi
+    repository: mahaarbo/urdf2casadi
+    stars: 120
+    forks: 31
+    description: Python library that converts a URDF kinematic chain into CasADi forward-kinematics functions.
+  - name: baldor
+    repository: crigroup/baldor
+    documentation: https://wiki.ros.org/baldor
+    stars: 14
+    forks: 13
+    description: Python tools for working with rotation matrices, quaternions, and homogeneous transformations in ROS.
+  - name: pusher_slider
+    repository: joaomoura24/pusher_slider
+    stars: 7
+    forks: 4
+    description: Models and trajectory optimisation examples for manipulating an object by pushing it across a plane.
+  - name: lbr_with_tools
+    repository: RViMLab/lbr_with_tools
+    stars: 1
+    forks: 1
+    description: ROS and Gazebo models of a KUKA LBR Med arm fitted with tools.
+  - name: geomagic_touch_x_ros2
+    repository: RViMLab/geomagic_touch_x_ros2
+    stars: 10
+    forks: 3
+    description: ROS 2 driver for the Ethernet-connected Geomagic Touch X haptic device.
+  - name: air_hockey_challenge
+    repository: AirHockeyChallenge/air_hockey_challenge
+    documentation: https://air-hockey-challenges-docs.readthedocs.io/en/latest/
+    stars: 47
+    forks: 30
+    description: Simulation environment and evaluation tools for the robot Air Hockey Challenge.
+  - name: TWAISurgRob-OSS-List
+    repository: KCL-BMEIS/TWAISurgRob-OSS-List
+    documentation: https://kcl-bmeis.github.io/TWAISurgRob-OSS-List/
+    stars: 3
+    forks: 3
+    description: Curated list of open-source tools for AI and sensing in surgical robotics.
+  - name: ark_framework
+    repository: Robotics-Ark/ark_framework
+    documentation: https://robotics-ark.github.io/ark_doc/
+    stars: 625
+    forks: 156
+    description: Python framework for building robotics and robot learning experiments.
+  - name: nextagea
+    repository: ros-pybullet/nextagea
+    documentation: https://github.com/ipab-slmc/nextagea_wiki/wiki
+    stars: 0
+    forks: 0
+    description: Robot descriptions and ROS launch files for the Edinburgh Nextage platform.
+- name: Libraries and Packages
+  projects:
+  - name: arxiv_papers
+    repository: cmower/arxiv_papers
+    stars: 1
+    forks: 0
+    archived: true
+    description: Python tools for finding and filtering research papers on arXiv.
+  - name: pybullet_log_reader
+    repository: cmower/pybullet_log_reader
+    stars: 0
+    forks: 0
+    archived: true
+    description: Python package for reading simulation logs recorded by PyBullet.
+  - name: OpTaS
+    repository: cmower/optas
+    documentation: https://cmower.github.io/optas/
+    stars: 149
+    forks: 21
+    description: An optimization-based task specification library for task and motion planning (TAMP), trajectory
+      optimization, and model predictive control in Python.
+  - name: ConFiGifY
+    repository: cmower/ConFiGifY
+    documentation: https://cmower.github.io/ConFiGifY/
+    stars: 1
+    forks: 0
+    description: A configuration file specification inspired by YAML. Reuse earlier settings in formulas,
+      matrix operations, and 3D rotations evaluated at load time.
+  - name: pyfri
+    repository: lbr-stack/pyfri
+    documentation: https://lbr-stack.readthedocs.io/en/latest/pyfri/doc/pyfri.html
+    stars: 41
+    forks: 10
+    description: KUKA Fast Robot Interface Python SDK. This project provides Python bindings for the FRI Client
+      SDK C++. The interface has been designed to be as similar as possible to that provided by KUKA.
+  - name: FRI-Client-SDK_Cpp
+    repository: cmower/FRI-Client-SDK_Cpp
+    stars: 9
+    forks: 1
+    archived: true
+    description: KUKA Fast Robot Interface C++ SDK. Provides a CMake alternative to building the FRI Library.
+  - name: spatial-casadi
+    repository: cmower/spatial-casadi
+    documentation: https://cmower.github.io/spatial-casadi/
+    stars: 20
+    forks: 2
+    description: Spatial transformation library for CasADi Python.
+  - name: aruco_markers
+    repository: cmower/aruco_markers
+    documentation: https://cmower.github.io/aruco_markers/
+    stars: 25
+    forks: 2
+    description: A compact Python package for handling ArUCo markers.
+  - name: clothoids
+    repository: cmower/clothoids
+    stars: 1
+    forks: 1
+    archived: true
+    description: A simple python package for generating Clothoids.
+  - name: pybib
+    repository: cmower/pybib
+    stars: 0
+    forks: 0
+    archived: true
+    description: Command line utilities to check, sort, merge BibTeX files.
+  - name: hyparam
+    repository: cmower/hyparam
+    stars: 0
+    forks: 0
+    archived: true
+    description: Container for hyper parameter tuning in machine learning.
+  - name: pid
+    repository: lbr-stack/pid
+    stars: 4
+    forks: 0
+    description: PID controller implementation in C++.
+  - name: pid.jl
+    repository: cmower/pid.jl
+    stars: 0
+    forks: 0
+    archived: true
+    description: PID controller implementation in Julia.
+  - name: figure_eight
+    repository: cmower/figure_eight
+    stars: 1
+    forks: 0
+    archived: true
+    description: Simple package that generates figure of eight motion.
+- name: ROS 2 Packages
+  projects:
+  - name: ros2-keyboard
+    repository: cmower/ros2-keyboard
+    stars: 15
+    forks: 14
+    description: Keyboard driver for ROS 2.
+  - name: eff_wrench
+    repository: cmower/eff_wrench
+    stars: 2
+    forks: 1
+    archived: true
+    description: ROS 2 node for estimating end-effector wrench.
+  - name: filter_tf
+    repository: cmower/filter_tf
+    stars: 0
+    forks: 0
+    description: ROS Node to filter a specified ROS TF transform.
+- name: ROS 1 Packages
+  projects:
+  - name: dmp-ros
+    repository: cmower/dmp-ros
+    documentation: https://wiki.ros.org/dmp
+    stars: 0
+    forks: 4
+    archived: true
+    description: Fork of the ROS dmp package for learning and generating robot trajectories with dynamic movement primitives.
+  - name: multijoy
+    repository: cmower/multijoy
+    stars: 1
+    forks: 0
+    archived: true
+    description: Combines input from multiple joysticks into a single ROS message.
+  - name: ros_pybullet_interface
+    repository: ros-pybullet/ros_pybullet_interface
+    documentation: https://ros-pybullet.github.io/ros_pybullet_interface/
+    stars: 87
+    forks: 14
+    description: A bridge between ROS and PyBullet.
+  - name: custom_ros_tools
+    repository: cmower/custom_ros_tools
+    stars: 0
+    forks: 3
+    archived: true
+    description: Several tools for ROS.
+  - name: operator_node
+    repository: cmower/operator_node
+    stars: 0
+    forks: 1
+    archived: true
+    description: Tools for mapping interface commands to operator signals.
+  - name: ik_ros
+    repository: cmower/ik_ros
+    stars: 2
+    forks: 1
+    archived: true
+    description: A standardized interface for IK solvers.
+  - name: teleop-ros
+    repository: cmower/teleop-ros
+    stars: 0
+    forks: 1
+    archived: true
+    description: Teleoperation tools for ROS.
+  - name: ros-mouse
+    repository: cmower/ros-mouse
+    stars: 1
+    forks: 0
+    archived: true
+    description: Mouse driver for ROS.
+  - name: safe_robot
+    repository: cmower/safe_robot
+    stars: 1
+    forks: 1
+    archived: true
+    description: A low-level ROS package for the safe operation of robots.
+- name: Emacs
+  projects:
+  - name: dotemacs
+    repository: cmower/dotemacs
+    stars: 0
+    forks: 0
+    description: My Emacs initialization.
+  - name: Orgnode
+    repository: cmower/Orgnode
+    documentation: https://web.archive.org/web/20231226033250/https://members.optusnet.com.au/~charles57/GTD/orgnode.html
+    stars: 1
+    forks: 0
+    archived: true
+    description: Read Org-mode files in Python.
+  - name: snopt-specs-mode
+    repository: cmower/snopt-specs-mode
+    stars: 0
+    forks: 0
+    archived: true
+    description: A (very) simple Emacs major mode for editing SNOPT SPECS files.
+- name: Misc
+  projects:
+  - name: two_dof_robot
+    repository: cmower/two_dof_robot
+    stars: 0
+    forks: 0
+    archived: true
+    description: Two-degree-of-freedom robot model with Python examples for dynamics, control, and trajectory optimisation.
+  - name: blockudoku
+    repository: cmower/blockudoku
+    stars: 0
+    forks: 0
+    archived: true
+    description: My PyGame implementation of Blockudoku.

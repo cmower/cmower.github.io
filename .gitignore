@@ -3,3 +3,11 @@
 
 # Mac
 .DS_Store
+
+# Local Jekyll build and Bundler cache
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/bundle/

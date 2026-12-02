@@ -1,0 +1,35 @@
+{% assign paper = include.paper %}
+{% assign first_link = paper.links | first %}
+{% assign primary = paper.primary | default: first_link[1] %}
+{% assign image_link = paper.full_image | default: primary %}
+{% assign animation = paper.animation | default: paper.links.Animation %}
+{% assign image = paper.image | default: animation %}
+<article class="paper{% unless image %} text-only{% endunless %}">
+  {% if image %}
+    <div class="paper-image">
+      {% if image_link %}<a href="{{ image_link | escape }}" aria-label="{{ paper.title | escape }}">{% endif %}
+      <picture>
+        {% if animation %}<source media="(prefers-reduced-motion: no-preference)" srcset="{{ animation | escape }}">{% endif %}
+        <img src="{{ image | escape }}" alt="{{ paper.image_alt | default: '' | escape }}" loading="lazy" decoding="async">
+      </picture>
+      {% if image_link %}</a>{% endif %}
+    </div>
+  {% endif %}
+  <div class="paper-info">
+    <h3>{% if primary %}<a href="{{ primary | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
+    {% if paper.venue %}<p class="venue"><strong>{{ paper.venue | escape }}{% if include.show_year and paper.issued %} · {{ paper.issued }}{% endif %}</strong></p>{% endif %}
+    {% if paper.authors %}{% include authors.html names=paper.authors %}{% endif %}
+    <div class="paper-notes">{{ paper.content }}</div>
+    {% if paper.links %}
+      <ul class="resource-links" aria-label="Resources for {{ paper.title | escape }}">
+        {% for link in paper.links %}<li><a href="{{ link[1] | escape }}">{{ link[0] | escape }}</a></li>{% endfor %}
+      </ul>
+    {% endif %}
+    {% if paper.press %}
+      <details class="press">
+        <summary>Press coverage</summary>
+        <ul>{% for outlet in paper.press %}<li><a href="{{ outlet[1] | escape }}">{{ outlet[0] | escape }}</a></li>{% endfor %}</ul>
+      </details>
+    {% endif %}
+  </div>
+</article>

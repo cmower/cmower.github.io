@@ -1,0 +1,9 @@
+{% capture message %}
+{{ include.item.text }}
+
+{{ include.references }}
+{% endcapture %}
+<li>
+  <time datetime="{{ include.item.month }}">{{ include.item.month | append: '-01' | date: '%b %Y' }}</time>
+  <div>{{ message | markdownify }}</div>
+</li>

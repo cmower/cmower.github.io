@@ -1,0 +1,14 @@
+<p class="authors">
+  {%- for name in include.names -%}
+    {%- assign profile = site.data.people[name] -%}
+    {%- capture byline -%}{% include short-name.html name=name %}{%- endcapture -%}
+    {%- if name == site.title -%}<strong>{%- endif -%}
+    {%- if profile -%}
+      <a href="{{ profile | escape }}" title="{{ name | escape }}">{{ byline | escape }}</a>
+    {%- else -%}
+      <span title="{{ name | escape }}">{{ byline | escape }}</span>
+    {%- endif -%}
+    {%- if name == site.title -%}</strong>{%- endif -%}
+    {%- unless forloop.last -%}, {% endunless -%}
+  {%- endfor -%}
+</p>

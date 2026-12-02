@@ -1,0 +1,15 @@
+{%- assign preferred = site.data.bylines[include.name] -%}
+{%- if preferred -%}
+  {{- preferred -}}
+{%- else -%}
+  {%- assign words = include.name | split: ' ' -%}
+  {%- assign given_names = words | pop -%}
+  {%- for given in given_names -%}
+    {%- assign parts = given | split: '-' -%}
+    {%- for part in parts -%}
+      {{- part | slice: 0 }}.{% unless forloop.last %}-{% endunless %}
+    {%- endfor -%}
+    {{- ' ' -}}
+  {%- endfor -%}
+  {{- words | last -}}
+{%- endif -%}

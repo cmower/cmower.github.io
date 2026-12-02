@@ -1,0 +1,34 @@
+{% assign project = include.project %}
+{% assign project_url = project.url %}
+{% if project.repository %}
+  {% assign repo_url = project.repository | prepend: "https://github.com/" %}
+  {% assign project_url = project.url | default: repo_url %}
+{% endif %}
+<li data-stars="{{ project.stars | default: -1 | escape }}"{% if project.repository %} data-repository="{{ project.repository | escape }}"{% endif %}>
+  <div class="project-heading">
+    <h3>{% if project_url %}<a href="{{ project_url | escape }}">{{ project.name | escape }}</a>{% else %}{{ project.name | escape }}{% endif %}</h3>
+    {% if project.repository %}
+      <a class="repo-stars" href="{{ repo_url | escape }}/stargazers"{% unless project.stars %} hidden{% endunless %}>
+        <span class="repo-star-icon" role="img" aria-label="GitHub stars for {{ project.name | escape }}">★</span>
+        <span class="repo-star-count">{{ project.stars }}</span>
+      </a>
+      <a class="repo-forks" href="{{ repo_url | escape }}/forks"{% unless project.forks %} hidden{% endunless %}>
+        <svg class="repo-fork-icon" width="14" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" role="img" aria-label="GitHub forks of {{ project.name | escape }}">
+          <circle cx="4" cy="3" r="1.75"/><circle cx="12" cy="3" r="1.75"/><circle cx="8" cy="13" r="1.75"/>
+          <path d="M4 4.75V6a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2V4.75M8 8v3.25"/>
+        </svg>
+        <span class="repo-fork-count">{{ project.forks }}</span>
+      </a>
+    {% endif %}
+    {% if project.repository or project.archived %}
+      <span class="repo-archived"{% unless project.archived %} hidden{% endunless %}>Archived</span>
+    {% endif %}
+    {% if project.documentation %}
+      <div class="resource-links">
+        <a href="{{ project.documentation | escape }}" aria-label="Documentation for {{ project.name | escape }}">Documentation</a>
+      </div>
+    {% endif %}
+  </div>
+  {% if project.status %}<span class="status">{{ project.status | escape }}</span>{% endif %}
+  {{ project.description | markdownify }}
+</li>
