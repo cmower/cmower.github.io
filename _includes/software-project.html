@@ -10,7 +10,14 @@
     {% if project.repository %}
       <a class="repo-stars" href="{{ repo_url | escape }}/stargazers"{% unless project.stars %} hidden{% endunless %}>
         <span class="repo-star-icon" role="img" aria-label="GitHub stars for {{ project.name | escape }}">★</span>
-        <span class="repo-star-count">{{ project.stars }}</span>
+        <span class="repo-star-count">
+          {%- assign star_digits = project.stars | append: "" | split: "" -%}
+          {%- for digit in star_digits -%}
+            {%- assign group_offset = forloop.rindex | modulo: 3 -%}
+            {%- if forloop.first == false and group_offset == 0 -%},{%- endif -%}
+            {{- digit -}}
+          {%- endfor -%}
+        </span>
       </a>
       <a class="repo-forks" href="{{ repo_url | escape }}/forks"{% unless project.forks %} hidden{% endunless %}>
         <svg class="repo-fork-icon" width="14" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" role="img" aria-label="GitHub forks of {{ project.name | escape }}">

@@ -3,7 +3,8 @@
 
 {{ include.references }}
 {% endcapture %}
-<li>
+<li class="news-item">
   <time datetime="{{ include.item.month }}">{{ include.item.month | append: '-01' | date: '%b %Y' }}</time>
-  <div>{{ message | markdownify }}</div>
+  {% if include.item.tag %}<strong class="news-tag news-tag-{{ include.item.tag | slugify }}">{{ include.item.tag | escape }}</strong>{% endif %}
+  <div class="news-message">{{ message | markdownify }}</div>
 </li>

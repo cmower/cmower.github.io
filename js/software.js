@@ -47,7 +47,7 @@ async function refreshRepositories(owner, pending) {
       for (const row of rows) {
         row.dataset.stars = count;
         const stars = row.querySelector(".repo-stars");
-        stars.querySelector(".repo-star-count").textContent = count;
+        stars.querySelector(".repo-star-count").textContent = count.toLocaleString("en-US");
         stars.hidden = false;
         const forks = row.querySelector(".repo-forks");
         forks.querySelector(".repo-fork-count").textContent = repo.forks_count;

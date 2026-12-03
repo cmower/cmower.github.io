@@ -1,4 +1,5 @@
 - name: Code contributor
+  intro: I’ve contributed code to the following open-source projects.
   projects:
   - name: rosdistro
     repository: ros/rosdistro

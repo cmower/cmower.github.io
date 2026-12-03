@@ -35,12 +35,13 @@ Enter full names in the author list. The site displays `Jane Smith` as **J. Smit
 
 ## Add news
 
-Prepend one entry to [_data/news.yml](_data/news.yml). Use a month in `YYYY-MM` format and write the announcement on the indented line. Markdown links and emphasis work.
+Prepend one entry to [_data/news.yml](_data/news.yml). Choose a tag from the existing entries, use a month in `YYYY-MM` format, and write the announcement on the indented line. Markdown links and emphasis work.
 
 ```yaml
 - month: "2026-11"
+  tag: Software
   text: >-
-    I worked with [Jane Smith] on our latest paper. The [code](https://example.org/code) is available.
+    I released the [code](https://example.org/code) for a project I worked on with [Jane Smith].
 ```
 
 The first six entries appear under **News**. All remaining entries are available under **Show older news**. You control the order within each month.
