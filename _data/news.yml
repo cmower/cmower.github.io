@@ -24,6 +24,13 @@
     robots manipulation tasks that depend on contact.
 
 - month: "2026-03"
+  tag: Event
+  text: >-
+    We published the [results and match videos](https://air-hockey-challenge.robot-learning.net/leaderboard)
+    from the 2025 Robot Air Hockey Challenge. Team LLL beat Team Nami-Hockey 4–3 in the real-world
+    final, and Team Chicken Hockey beat Team SpaceR 4–1 to take third place.
+
+- month: "2026-03"
   tag: Paper
   text: >-
     Paper published in *Nature Machine Intelligence* on [ROS-LLM](https://www.nature.com/articles/s42256-026-01186-z).
@@ -39,12 +46,26 @@
     Paper published in *IEEE Robotics and Automation Letters* on [OpenPyRo-A1](https://ieeexplore.ieee.org/document/11260951),
     a low-cost bimanual robot.
 
+- month: "2025-10"
+  tag: Event
+  text: >-
+    I co-organized the [LeaPRiDE workshop](https://leapride.robot-learning.net/) with [Jan Peters]
+    and his team at IROS 2025 in Hangzhou.
+
 - month: "2025-09"
   tag: Talk
   text: >-
     I was invited to talk at [RLChina 2025](http://rlchina.org/rlchina_2025/Workshop.html#workshop2),
     held at Tsinghua University in Beijing, about Ark, an open-source Python framework I helped
     develop for robot learning. Watch the [talk recording](https://www.chaspark.com/#/live/1184189051703066624?anchorV=1211467116375224320&multi=zh&isOriginal=1).
+
+- month: "2025-07"
+  tag: Event
+  text: >-
+    We [announced](https://www.linkedin.com/posts/atalay-donat-03a542370_air-hockey-challenge-23-activity-7347918918205784064-xQu8)
+    the second [Robot Air Hockey Challenge](https://air-hockey-challenge.robot-learning.net/),
+    the competition associated with our LeaPRiDE workshop at IROS 2025. Teams would compete in
+    simulation for four places in the finals on real robots.
 
 - month: "2025-04"
   tag: Paper
